@@ -1,0 +1,13 @@
+{"date":"2026-11-30","intro_q":"seoul city morning monday commute",
+"scenes":[
+{"src":"이투데이 · 11.30","lines":["10월 서울 아파트 거래","[[#4231#건]]으로 1년 새 61.7%↓","전월보다는 8.1% 늘었어요","서울 월세 비중은 70%예요"],"ctr":{"label":"10월 서울 아파트 거래","n":4231,"u":"건"},"q":"quiet residential street seoul winter","mood":"down"},
+{"src":"데일리안 · 11.30","lines":["10월 수도권 착공","[[#13964#가구]]로 한 달 새 50%↑","서울은 2,270가구, 93%↑","1~10월 누적은 1.7%↓예요"],"ctr":{"label":"10월 수도권 착공","n":13964,"u":"가구"},"q":"excavator construction site foundation","mood":"up"},
+{"src":"파이낸셜뉴스 · 11.30","lines":["전국 미분양 [[6.7만 가구]]","전월보다 2.2% 늘었어요","지방이 5만222가구예요","충남이 1만1,307가구예요"],"ctr":{"label":"10월 말 전국 미분양","n":67412,"u":"가구"},"q":"unsold empty apartment buildings countryside","mood":"down"},
+{"src":"세계일보 · 11.30","lines":["5대 은행 가계대출","[[2.4조]] 늘어 786조예요","주담대는 8개월 연속 증가","10월 신규 주담대 5.1%예요"],"ctr":{"label":"가계대출 증가액","n":2.4,"dec":true,"u":"조 원"},"q":"bank building exterior glass city","mood":"up"},
+{"src":"파이낸셜뉴스 · 11.29","lines":["대통령이 집값 급락 시","[[공공 매입임대]] 확대 검토","공공주택 비중 8%에서","20%까지 늘려야 한다고요"],"ctr":{"label":"공공주택 비중","t":"8% → 20%"},"q":"government building facade columns","mood":"neutral"},
+{"src":"서플 · 11.27","lines":["한화갤러리아가 종로","[[보령빌딩]] 인수에 합류해요","코람코와 공동 입찰했어요","투자확약 [[#250#억]] 조건부예요"],"ctr":{"label":"한화갤러리아 투자확약","n":250,"u":"억 원"},"q":"old office building downtown street","mood":"deal"},
+{"src":"딜북뉴스 · 11.24","lines":["을지로3가 신축 오피스","[[르네스퀘어]] 매각 우협에","한국토지신탁이 뽑혔어요","매도자는 우림AMC예요"],"ctr":{"label":"르네스퀘어 우협","t":"한국토지신탁"},"q":"modern office building lobby atrium","mood":"deal"},
+{"src":"딜북뉴스 · 11.25","lines":["액티스가 데이터센터","[[#2#곳]]을 묶어 판대요","안양 에포크와 영등포","양평센터 패키지예요"],"ctr":{"label":"액티스 매각 데이터센터","n":2,"u":"곳 패키지"},"q":"server room blue lights","mood":"deal"},
+{"src":"이투데이 · 11.30","lines":["1기 신도시 재건축","산본 9-2구역은 [[입찰 무산]]","응찰한 건설사가 없었어요","분당은 수주 경쟁이에요"],"ctr":{"label":"산본 9-2구역 입찰","t":"응찰 0곳"},"q":"new town apartment complex aerial park","mood":"neutral"},
+{"src":"글로벌이코노믹 · 11.24","lines":["10대 건설사 도시정비","올해 수주 [[55.7조]] 돌파","작년 연간 48.6조를","벌써 넘어섰어요"],"ctr":{"label":"10대 건설사 도시정비 수주","n":55.7,"dec":true,"u":"조 원"},"q":"architect blueprints model building","mood":"deal"}
+]}
