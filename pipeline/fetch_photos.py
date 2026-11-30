@@ -6,14 +6,23 @@ W=sys.argv[1];K=os.environ["UNSPLASH_KEY"];nj=json.load(open(f"{W}/news.json"))
 H={"Authorization":"Client-ID "+K,"Accept-Version":"v1"}
 def get(u,raw=False):
     r=urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=30).read();return r if raw else json.loads(r)
-used=set();by={}
+import glob
+# 최근 3개 날짜 릴스에서 쓴 사진가·사진 id는 피한다 (reels/*/by.json, ids.json)
+root=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","reels")
+recent=sorted(d for d in glob.glob(root+"/*/") if os.path.exists(d+"by.json") and os.path.basename(d.rstrip("/"))<nj.get("date","9999"))[-3:]
+avoid_by=set();avoid_id=set()
+for d in recent:
+    avoid_by|=set(json.load(open(d+"by.json")).values())
+    if os.path.exists(d+"ids.json"):avoid_id|=set(json.load(open(d+"ids.json")).values())
+used=set();by={};ids={};used_by=set()
 qs=[nj.get("intro_q","korea apartment complex sunrise")]+[s["q"] for s in nj["scenes"]]
 for i,q in enumerate(qs):
     res=get("https://api.unsplash.com/search/photos?"+urllib.parse.urlencode(dict(query=q,orientation="portrait",content_filter="high",per_page=10)))["results"]
-    pick=next((r for r in res if r["id"] not in used),None)
+    ok=lambda r:r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
+    pick=next((r for r in res if ok(r)),None)
     if not pick: raise SystemExit(f"no photo for {q}")
-    used.add(pick["id"]);by[i]=pick["user"]["name"]
+    used.add(pick["id"]);by[i]=pick["user"]["name"];ids[i]=pick["id"];used_by.add(by[i])
     open(f"{W}/bg{i}.jpg","wb").write(get(pick["urls"]["raw"]+"&w=1400&h=2000&fit=crop&q=85&fm=jpg",True))
     try:get(pick["links"]["download_location"])
     except Exception:pass
-json.dump(by,open(f"{W}/by.json","w"),ensure_ascii=False);print(by)
+json.dump(by,open(f"{W}/by.json","w"),ensure_ascii=False);json.dump(ids,open(f"{W}/ids.json","w"));print(by)

@@ -11,9 +11,10 @@
    - lines: 4줄, 줄당 약 16자 이내. 강조는 [[단어]], 카운트업 숫자는 #350#만. 톤은 편한 구어체(~예요/~했어요), 힙한 수사 금지, 숫자는 기사 근거만.
    - ctr: 큰 숫자 하나(n, dec:true면 소수1자리) 또는 텍스트 t. 기사에 없는 숫자 금지.
    - mood: (현재 비활성: render.py MASCOT=False) 갱스터 마스코트(AI로 만든 고정 이미지 pipeline/char/*.png를 움직여 씀. 매일 새로 생성하지 않음. 영상 하단/측면에 자동 배치)의 표정·동작. up=상승·증가·호재(점프), down=하락·감소·악재(풀죽음), deal=딜·매각·인수·수주(deal.png가 없으면 기본 포즈로 대체), neutral=그 외(손 흔들기).
+   - intro_q: 매일 다른 주제·구도로 바꾼다(최근 3일 intro_q와 겹치지 않게, 예: 요일·날씨·장소를 바꿔서). 같은 검색어를 반복하면 같은 사진이 나온다.
    - q: 기사 내용과 시각적으로 맞는 사진 검색어. 10개 모두 서로 다른 피사체·구도로(예: 'office tower skyline dusk', 'logistics warehouse aerial', 'hotel lobby interior', 'construction site cranes', 'handshake business meeting', 'subway commuters seoul', 'apartment complex night windows'). 콘크리트 외벽 클로즈업·동전·열쇠 같은 흔한 컷은 하루 최대 1장. 사람 얼굴 중심은 피함.
 4. `UNSPLASH_KEY=<키> python3 pipeline/fetch_photos.py workdir` 후 `python3 -I pipeline/render.py workdir` → workdir/reel.mp4 (약 62초, BGM 포함). 영상 중간 프레임 1~2개 `--prev`로 확인(글자 잘림/겹침).
-5. workdir/news.json과 by.json도 reels/YYYY-MM-DD/에 함께 복사한다(다음날 중복 회피용). reel.mp4를 reels/YYYY-MM-DD/reel.mp4로 복사 → git commit(-c user.name=boozi -c user.email=gvcaspyun@gmail.com) → push.
+5. workdir/news.json과 by.json, ids.json도 reels/YYYY-MM-DD/에 함께 복사한다(다음날 중복 회피용). reel.mp4를 reels/YYYY-MM-DD/reel.mp4로 복사 → git commit(-c user.name=boozi -c user.email=gvcaspyun@gmail.com) → push.
 6. raw URL(https://raw.githubusercontent.com/gvcaspyun-cloud/boozi_gang/main/reels/YYYY-MM-DD/reel.mp4)이 200 되면 Windsor instagram `create_video_post`(share_to_feed true, thumb_offset 600) 실행.
 7. 캡션: "📰 오늘의 부동산 뉴스 TOP 10, 1분 뉴스로 정리했어요" + 한줄 요약 + "매일 아침 8시 30분, @boozi_gang 팔로우하고 놓치지 마세요 🔔" + "출처: 언론사들" + "사진: Unsplash (사진가 이름들, by.json)" + 해시태그 10개. 면책문구 넣지 않음.
 8. 실패 시 재시도 1회, 그래도 실패하면 게시하지 말고 원인을 요약해 알림.
@@ -22,6 +23,9 @@
 - 영상 하단/상단에 브랜드 박스·출처 표기 없음(출처는 캡션에만).
 - 실존 인물 사진·로고·유료 이미지 사용 금지.
 - 주말 실행 없음(월~금).
+
+## 사진 중복 방지
+- fetch_photos.py가 최근 3일 릴스의 사진가·사진 id를 자동으로 건너뛴다(같은 날 안에서도 사진가 중복 없음). 결과 by.json에 최근 날짜와 겹치는 이름이 있는지 확인하고, 있으면 q를 바꿔 다시 받는다.
 
 ## 품질 점검(게시 전 필수)
 - `python3 -I pipeline/render.py workdir --prev`로 prev_*.png를 만들어 12장을 한 장으로 합쳐 눈으로 확인: 글자가 화면 밖으로 나가거나 겹치지 않는지. 문제면 문구를 줄이고 다시 렌더.
