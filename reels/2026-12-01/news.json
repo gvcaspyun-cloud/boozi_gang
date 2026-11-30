@@ -1,0 +1,12 @@
+{"date":"2026-12-01","intro_q":"seoul cafe window winter tuesday morning","scenes":[
+{"src":"뉴스톱 · 11.30","lines":["신한은행이 서소문","[[퍼시픽타워]]를 샀어요","매입가는 [[6,975억]]원","본점 옆 제2 사옥으로 써요"],"ctr":{"label":"퍼시픽타워 매입가","n":6975,"u":"억 원"},"q":"glass office tower looking up","mood":"deal"},
+{"src":"한국경제 · 12.01","lines":["서울 전셋값 11월 [[0.77%]]↑","25개 구가 모두 올랐어요","금천 1.45%, 노원 1.44%","노원 중계동 84㎡ 9.2억"],"ctr":{"label":"서울 전세지수 11월","t":"+0.77%"},"q":"moving boxes apartment hallway","mood":"up"},
+{"src":"서울신문 · 11.30","lines":["호반건설이 안산","[[주공4단지]] 재건축 수주","1,117가구, 공사비 3,712억","올해 정비 수주 1.5조 돌파"],"ctr":{"label":"안산 주공4단지","n":1117,"u":"가구"},"q":"apartment construction cranes sunrise","mood":"deal"},
+{"src":"재경일보 · 12.01","lines":["10월 신규 주담대 금리","[[4.98%]]로 6개월 연속 상승","중소기업 대출보다 0.33%p↑","역전 폭 통계 이래 최대예요"],"ctr":{"label":"10월 신규 주담대 금리","t":"4.98%"},"q":"calculator and documents desk","mood":"down"},
+{"src":"파이낸셜뉴스 · 11.30","lines":["서울시가 캐피탈랜드와","[[호텔]] 투자 협약을 맺어요","서울 호텔에 약 4,800억 투자","노부 호텔·레지던스도 추진"],"ctr":{"label":"호텔 투자 계획","n":4800,"u":"억 원"},"q":"hotel lobby interior lounge","mood":"deal"},
+{"src":"뉴스핌 · 11.30","lines":["12월 아파트 분양 예정","[[2.3만]]가구로 49% 늘어요","수도권 15,650가구 쏠림","서초 디에이치반포124 출격"],"ctr":{"label":"12월 분양 예정","n":23223,"u":"가구"},"q":"architectural model miniature houses","mood":"up"},
+{"src":"이투데이 · 11.30","lines":["골드만삭스·브룩필드","[[서울 부동산]]에 관심이에요","IFC는 인수 때 공실 35%","지금은 공실이 없어요"],"ctr":{"label":"IFC 인수 당시 공실률","n":35,"u":"%"},"q":"city skyline financial district night","mood":"deal"},
+{"src":"파이낸셜뉴스 · 11.30","lines":["12월 중견건설사 분양","[[9,731]]가구로 117%↑","수도권 2,840가구","세종이 2,191가구로 최다"],"ctr":{"label":"중견건설 12월 공급","n":9731,"u":"가구"},"q":"apartment complex rural city aerial","mood":"up"},
+{"src":"재경일보 · 12.01","lines":["서울 주택 인허가","1~10월 [[5.1만]]가구, 44%↑","전국 인허가는 11.7%↓","전국 준공은 26.9%↓"],"ctr":{"label":"서울 인허가 1~10월","n":50894,"u":"가구"},"q":"construction permit documents stamp","mood":"neutral"},
+{"src":"헤럴드경제 · 11.26","lines":["서울 토지거래허가구역","[[12월 31일]]에 끝나요","국토부는 연장 여부 검토","서울 매물 8.3만건, 45.6%↑"],"ctr":{"label":"서울 아파트 매매 매물","t":"8.3만건"},"q":"city map pins planning","mood":"neutral"}
+]}
