@@ -18,9 +18,12 @@ for d in recent:  # 사진 id는 지난 전체 기록에서 제외
 used=set();by={};ids={};used_by=set()
 qs=[nj.get("intro_q","korea apartment complex sunrise")]+[s["q"] for s in nj["scenes"]]
 for i,q in enumerate(qs):
-    res=get("https://api.unsplash.com/search/photos?"+urllib.parse.urlencode(dict(query=q,orientation="portrait",content_filter="high",per_page=30)))["results"]
     ok=lambda r:r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
-    pick=next((r for r in res if ok(r)),None)
+    pick=None;w=q.split()
+    for qq in [q]+[" ".join(w[:n]) for n in range(len(w)-1,1,-1)]:  # 결과 없으면 단어를 줄여 재시도
+        res=get("https://api.unsplash.com/search/photos?"+urllib.parse.urlencode(dict(query=qq,orientation="portrait",content_filter="high",per_page=30)))["results"]
+        pick=next((r for r in res if ok(r)),None)
+        if pick:break
     if not pick: raise SystemExit(f"no photo for {q}")
     used.add(pick["id"]);by[i]=pick["user"]["name"];ids[i]=pick["id"];used_by.add(by[i])
     open(f"{W}/bg{i}.jpg","wb").write(get(pick["urls"]["raw"]+"&w=1400&h=2000&fit=crop&q=85&fm=jpg",True))

@@ -1,0 +1,12 @@
+{"date":"2026-12-07","intro_q":"monday morning rooftop skyline clouds snow","scenes":[
+{"src":"헤럴드경제 · 12.06","lines":["GS건설이 [[이틀 새]] 수주","여의도 삼익·은하 포함","3건 합쳐 [[1.6조]] 규모예요","올해 누적 [[8.9조]] 역대 최대"],"ctr":{"label":"GS건설 이틀 수주","n":1.6,"dec":true,"u":"조 원"},"q":"apartment towers city dusk","mood":"deal"},
+{"src":"연합뉴스 · 12.06","lines":["코람코가 [[롯데 덕평]]","물류센터를 인수했어요","거래가 [[2,622억]] 원","평당 약 670만 원이에요"],"ctr":{"label":"롯데 덕평 물류센터","n":2622,"u":"억 원"},"q":"container terminal cargo aerial","mood":"deal"},
+{"src":"서울경제TV · 12.06","lines":["수도권 물류 공급이","연평균 [[78%]] 줄 전망","A급 공실률 [[13.1%]]","전분기보다 2.47%p 낮아요"],"ctr":{"label":"수도권 A급 물류 공실","n":13.1,"dec":true,"u":"%"},"q":"empty highway trucks night","mood":"neutral"},
+{"src":"한국경제 · 12.01","lines":["코람코리츠가 호텔에","투자를 [[5배]]로 늘려요","2030년 [[3,000억]] 목표","안국역 호텔은 27년 준공"],"ctr":{"label":"호텔 투자 목표","n":3000,"u":"억 원"},"q":"boutique hotel lobby interior","mood":"deal"},
+{"src":"파이낸셜뉴스 · 12.06","lines":["올해 전국 분양 물량","계획의 [[115%]]예요","서울은 계획의 [[75%]]","내년 민간 분양은 더 꽁꽁"],"ctr":{"label":"전국 분양 달성률","n":115,"u":"%"},"q":"apartment model house showroom","mood":"neutral"},
+{"src":"매일일보 · 12.06","lines":["12월 둘째 주 청약","전국 [[9,666]]가구예요","세종 [[2,191]]가구는 8일 접수","12곳에서 분양해요"],"ctr":{"label":"둘째 주 청약","n":9666,"u":"가구"},"q":"sejong city apartments aerial","mood":"neutral"},
+{"src":"파이낸셜뉴스 · 12.02","lines":["12월 보금자리론 금리","[[동결]]됐어요","10년 만기 [[5.00%]]","50년 만기 [[5.30%]]예요"],"ctr":{"label":"보금자리론 10년","n":5.0,"dec":true,"u":"%"},"q":"house model mortgage documents desk","mood":"neutral"},
+{"src":"국제뉴스 · 12.03","lines":["전국 아파트 매매","[[0.03%]] 올랐어요","경기는 [[0.15%]] 상승","용인 기흥은 [[0.61%]]"],"ctr":{"label":"용인 기흥구 매매","t":"+0.61%"},"q":"suburban apartments highway aerial","mood":"up"},
+{"src":"머니투데이 · 12.04","lines":["서울 강남 11개구","[[-0.12%]] 하락했어요","강북 14개구는 [[+0.12%]]","송파 -0.57% 노원 +0.21%"],"ctr":{"label":"강남 vs 강북","t":"강남↓ 강북↑"},"q":"dense residential rooftops hills city","mood":"down"},
+{"src":"매일일보 · 12.06","lines":["개포주공 6·7단지는","내년 2월 이주를 시작해요","대치 은마와 합치면","[[6천 가구]] 넘는 전월세 수요"],"ctr":{"label":"강남 재건축 이주","n":6000,"u":"가구+"},"q":"moving boxes apartment entrance","mood":"up"}
+]}
