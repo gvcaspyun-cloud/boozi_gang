@@ -19,7 +19,7 @@ function counter(s,lt){const c=s.ctr;if(!c)return;const L=s.lay,e=eo(cl((lt-0.15
  const f=Math.min(1,900/(w0+wu)),fs=200*f,us=66*f,tw=w0*f+wu*f;
  const P=[{x:66,ly:490,ny:690},{x:66,ly:1390,ny:1600},{x:(1080-tw)/2,ly:560,ny:770}][L];
  cx.save();cx.globalAlpha=e;cx.translate(0,(1-e)*30);cx.shadowColor='rgba(0,0,0,.55)';cx.shadowBlur=24;cx.textBaseline='alphabetic';
- cx.fillStyle='#FFE500';cx.font="700 34px PT";if(L==2){cx.textAlign='center';cx.fillText(c.label,540,P.ly)}else{cx.textAlign='left';cx.fillText(c.label,70,P.ly)}
+ cx.fillStyle='#FFE500';cx.font="700 44px PT";if(L==2){cx.textAlign='center';cx.fillText(c.label,540,P.ly)}else{cx.textAlign='left';cx.fillText(c.label,70,P.ly)}
  cx.textAlign='left';let txt=c.t;if(c.n!=null){const v=c.n*eo(cl((lt-0.25)/1.6));txt=c.dec?v.toFixed(1):Math.round(v).toLocaleString('en-US')}
  cx.fillStyle='#fff';cx.font="800 "+fs+"px PT";cx.fillText(txt,P.x,P.ny);const w=cx.measureText(c.n!=null?fin:txt).width;
  if(c.u){cx.font="800 "+us+"px PT";cx.fillText(c.u,P.x+w+18*f,P.ny)}cx.restore()}
