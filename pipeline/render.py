@@ -10,7 +10,7 @@ CSS=open(f"{H}/style.css").read().replace("__FD__",FD)
 nj=json.load(open(f"{OUT}/news.json"));d=datetime.date.fromisoformat(nj["date"]);WD="월화수목금토일"[d.weekday()]
 n=len(nj["scenes"])
 scenes=[("intro",None,["오늘의 부동산 뉴스","[[1분 뉴스]]로 정리했어요",f"{d.month}월 {d.day}일 {WD}요일"],1.0,dict(label="매일 아침 8:30",t=f"TOP {n}"))]
-for i,s in enumerate(nj["scenes"]):scenes.append((s["src"],f"{i+1:02d}",s["lines"],1.05,s["ctr"]))
+for i,s in enumerate(nj["scenes"]):scenes.append((s["src"],f"{i+1:02d} / {n:02d}",s["lines"],1.05,s["ctr"]))
 scenes.append(("outro",None,["[[매일 아침 8시 30분]]","부동산 1분 뉴스","@boozi_gang 팔로우"],1.0,dict(label="매일 아침",t="08:30")))
 STEP,LEAD,TAIL=0.85,0.25,0.9
 MD=['neutral']+[s.get('mood','neutral') for s in nj['scenes']]+['neutral']

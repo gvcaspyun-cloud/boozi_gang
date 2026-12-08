@@ -1,0 +1,12 @@
+{"date":"2026-12-09","intro_q":"winter wednesday city street morning fog","scenes":[
+{"src":"이투데이 · 12.08","lines":["서울 [[수서]] 로즈데일빌딩","오피스·상가가 팔렸어요","거래가 약 [[2,700억]] 원","7년 만에 주인이 바뀌었어요"],"ctr":{"label":"수서 로즈데일빌딩","n":2700,"u":"억 원"},"q":"glass office building low angle","mood":"deal"},
+{"src":"아시아경제 · 12.08","lines":["12월 [[분양전망지수]]","전국 [[72.9]]로 떨어졌어요","수도권은 한 달 새","[[18.9p]] 급락했어요"],"ctr":{"label":"12월 전국 분양전망지수","n":72.9,"dec":true,"u":"▼ 8.4p"},"q":"apartment construction site winter","mood":"down"},
+{"src":"헤럴드경제 · 12.08","lines":["강남역 [[금성상가]] 공매","벌써 [[13번]] 유찰됐어요","감정가는 약 1,304억 원","최저가는 [[952억]] 원이에요"],"ctr":{"label":"강남역 상가 공매 최저가","n":952,"u":"억 원"},"q":"gangnam street storefronts night","mood":"deal"},
+{"src":"아시아투데이 · 12.08","lines":["[[대우건설]] 정비사업","11월까지 [[5.3조]] 수주","2022년 기록을 넘어","[[역대 최대]]예요"],"ctr":{"label":"대우건설 정비사업 누적 수주","n":53423,"u":"억 원"},"q":"tower crane blue hour construction","mood":"deal"},
+{"src":"한겨레 · 12.08","lines":["서울 정비사업장 63곳","가구의 [[68%]]가 세입자","새로 짓는 집 중","임대는 [[14%]]뿐이에요"],"ctr":{"label":"정비사업장 세입자 비율","n":68.3,"dec":true,"u":"%"},"q":"old residential alley houses korea","mood":"neutral"},
+{"src":"이투데이 · 12.08","lines":["이천 [[물류센터]] 매각","[[750억]] 원에 계약했어요","웰크론 관계사가 팔고","PF 부담을 덜게 됐어요"],"ctr":{"label":"이천 장호원 물류센터","n":750,"u":"억 원"},"q":"distribution warehouse exterior aerial","mood":"deal"},
+{"src":"머니투데이 · 12.08","lines":["약 30조 [[목동 재건축]]","아직 [[경쟁입찰]]이 없어요","6·10·12·13단지는","한 곳만 응찰해 정해졌어요"],"ctr":{"label":"목동 재건축 총사업비","n":30,"u":"조 원"},"q":"aerial apartment complex trees city","mood":"neutral"},
+{"src":"연합뉴스 · 12.08","lines":["[[대구백화점]] 본점 매각","[[1,300억]] 원 계약인데","2차 중도금까지 들어왔어요","잔금은 내년 12월이에요"],"ctr":{"label":"동성로 본점 매각가","n":1300,"u":"억 원"},"q":"glass atrium skylight architecture","mood":"deal"},
+{"src":"파이낸셜뉴스 · 12.08","lines":["[[주담대]] 금리 부담 커져요","10월 평균 [[연 4.98%]]","6개월 연속 올랐고","14년 7개월 만에 최고예요"],"ctr":{"label":"10월 주택담보대출 평균금리","t":"4.98%"},"q":"calculator pen financial papers","mood":"up"},
+{"src":"아시아경제 · 12.08","lines":["[[양천구]] 재건축이 빨라져요","목동 등 15개 단지","행정절차를 평균","[[223일]] 줄였어요"],"ctr":{"label":"재건축 행정절차 평균 단축","n":223,"u":"일"},"q":"hourglass desk window light","mood":"up"}
+]}
