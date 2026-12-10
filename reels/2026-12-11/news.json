@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-11",
+ "hook": "송파 집값 [[한 주 -0.58%]]",
+ "intro_q": "friday evening city lights winter bokeh",
+ "scenes": [
+  {
+   "src": "아주경제 · 12.10",
+   "lines": [
+    "서울 아파트값이",
+    "[[2주 연속]] 내렸어요",
+    "송파 [[-0.58%]] 강남 -0.38%",
+    "노원은 0.20% 올랐고요"
+   ],
+   "ctr": {
+    "label": "서울 주간 매매가",
+    "t": "-0.05%"
+   },
+   "q": "seoul river city aerial cloudy",
+   "mood": "down"
+  },
+  {
+   "src": "글로벌이코노믹 · 12.10",
+   "lines": [
+    "미분양이 남으면",
+    "[[LH가 사주는]] 약속을",
+    "규제지역 민간택지로 넓혀요",
+    "조건 따라 최대 [[100%]]"
+   ],
+   "ctr": {
+    "label": "매입 기준가격",
+    "t": "최대 100%"
+   },
+   "q": "unfinished building scaffolding morning",
+   "mood": "neutral"
+  },
+  {
+   "src": "한국경제 · 12.07",
+   "lines": [
+    "[[골드만삭스]]가 투자한",
+    "양평동 호텔이 문 열었어요",
+    "공유오피스를 객실로 바꿔",
+    "95실이 [[146실]]이 됐어요"
+   ],
+   "ctr": {
+    "label": "골드만·오라이언 투자",
+    "n": 530,
+    "u": "억 원"
+   },
+   "q": "modern hotel room bed interior",
+   "mood": "deal"
+  },
+  {
+   "src": "데일리한국 · 12.08",
+   "lines": [
+    "[[대우건설]]이 내일",
+    "목동8단지와 신월시영",
+    "시공권에 도전해요",
+    "두 곳 합쳐 약 [[2.37조]]"
+   ],
+   "ctr": {
+    "label": "예정 공사비 합계",
+    "t": "약 2.37조"
+   },
+   "q": "construction cranes blue sky low angle",
+   "mood": "deal"
+  },
+  {
+   "src": "아주경제 · 12.10",
+   "lines": [
+    "12월 [[입주전망지수]]가",
+    "[[75.3]]으로 떨어졌어요",
+    "한 달 새 10p 하락했고",
+    "잔금대출이 가장 큰 걸림돌"
+   ],
+   "ctr": {
+    "label": "전국 입주전망지수",
+    "n": 75.3,
+    "dec": true,
+    "u": "▼ 10p"
+   },
+   "q": "moving cardboard boxes empty room",
+   "mood": "down"
+  },
+  {
+   "src": "아시아경제 · 12.09",
+   "lines": [
+    "상장 [[리츠]]의 성장은",
+    "대부분 [[빚]]이었어요",
+    "늘어난 자산 11.7조 중",
+    "부채가 8.9조였어요"
+   ],
+   "ctr": {
+    "label": "자산 증가분 중 부채",
+    "n": 76,
+    "u": "%"
+   },
+   "q": "financial district glass towers reflection",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.07",
+   "lines": [
+    "[[지식산업센터]]가",
+    "경매로 쏟아져요",
+    "수도권 3분기 [[1,657건]]",
+    "1년 전의 약 2배예요"
+   ],
+   "ctr": {
+    "label": "3분기 수도권 경매",
+    "n": 1657,
+    "u": "건"
+   },
+   "q": "empty office space concrete floor",
+   "mood": "down"
+  },
+  {
+   "src": "아주경제 · 12.10",
+   "lines": [
+    "매매는 내려도",
+    "[[전세]]는 계속 올라요",
+    "서울 [[0.10%]] 상승",
+    "도봉은 0.30% 뛰었어요"
+   ],
+   "ctr": {
+    "label": "서울 주간 전셋값",
+    "t": "+0.10%"
+   },
+   "q": "apartment windows night lights facade",
+   "mood": "up"
+  },
+  {
+   "src": "아시아경제 · 12.10",
+   "lines": [
+    "[[주택공급 통합지원센터]]",
+    "오늘 문을 열어요",
+    "인허가와 금융을 돕고",
+    "공사비 갈등도 챙겨요"
+   ],
+   "ctr": {
+    "label": "내년 공적주택 예산",
+    "t": "30.5조 원"
+   },
+   "q": "architect team blueprint meeting hands",
+   "mood": "neutral"
+  },
+  {
+   "src": "이투데이 · 12.07",
+   "lines": [
+    "11월 아파트 [[경매]]가",
+    "올해 가장 많았어요",
+    "한 달 새 약 23% 늘었고",
+    "낙찰률은 [[32.4%]]예요"
+   ],
+   "ctr": {
+    "label": "11월 전국 아파트 경매",
+    "n": 4736,
+    "u": "건"
+   },
+   "q": "auction gavel courtroom wood",
+   "mood": "down"
+  }
+ ]
+}
