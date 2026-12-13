@@ -11,7 +11,7 @@ nj=json.load(open(f"{OUT}/news.json"));d=datetime.date.fromisoformat(nj["date"])
 n=len(nj["scenes"])
 scenes=[("intro",None,[nj.get("hook") or "오늘의 부동산 뉴스","[[1분 뉴스]]로 정리했어요",f"{d.month}월 {d.day}일 {WD}요일"],0.7,dict(label="매일 아침 8:30",t=f"TOP {n}"))]
 for i,s in enumerate(nj["scenes"]):scenes.append((s["src"],f"{i+1:02d} / {n:02d}",s["lines"],1.05,s["ctr"]))
-scenes.append(("outro",None,["[[매일 아침 8시 30분]]","부동산 1분 뉴스","@boozi_gang 팔로우"],1.0,dict(label="매일 아침",t="08:30")))
+scenes.append(("outro",None,["[[매일 아침 8시 30분]]","저장해두고 다시 보세요","@boozi_gang 팔로우"],1.0,dict(label="매일 아침",t="08:30")))
 STEP,LEAD,TAIL=0.85,0.25,0.9
 MD=['neutral']+[s.get('mood','neutral') for s in nj['scenes']]+['neutral']
 cfg=[dict(mood=(MD[i] if i<len(MD) else 'neutral'),lay=(i+d.day)%3,mv=(i*2+d.day)%5,src=s,no=nn,lines=l,step=st,lead=LEAD,ctr=c,dur=LEAD+len(l)*st+TAIL) for i,(s,nn,l,st,c) in enumerate(scenes)]
