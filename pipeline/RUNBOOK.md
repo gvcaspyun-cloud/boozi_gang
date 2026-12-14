@@ -12,7 +12,7 @@
    - ctr: 큰 숫자 하나(n, dec:true면 소수1자리) 또는 텍스트 t. 기사에 없는 숫자 금지.
    - mood: (현재 비활성: render.py MASCOT=False) 갱스터 마스코트(AI로 만든 고정 이미지 pipeline/char/*.png를 움직여 씀. 매일 새로 생성하지 않음. 영상 하단/측면에 자동 배치)의 표정·동작. up=상승·증가·호재(점프), down=하락·감소·악재(풀죽음), deal=딜·매각·인수·수주(deal.png가 없으면 기본 포즈로 대체), neutral=그 외(손 흔들기).
    - intro_q: 매일 다른 주제·구도로 바꾼다(최근 3일 intro_q와 겹치지 않게, 예: 요일·날씨·장소를 바꿔서). 같은 검색어를 반복하면 같은 사진이 나온다.
-   - q: 기사 내용과 시각적으로 맞는 사진 검색어. 10개 모두 서로 다른 피사체·구도로(예: 'office tower skyline dusk', 'logistics warehouse aerial', 'hotel lobby interior', 'construction site cranes', 'handshake business meeting', 'subway commuters seoul', 'apartment complex night windows'). 콘크리트 외벽 클로즈업·동전·열쇠 같은 흔한 컷은 하루 최대 1장. 사람 얼굴 중심은 피함.
+   - q: 기사 내용과 시각적으로 맞는 사진 검색어. 10개 모두 서로 다른 피사체·구도로(예: 'office tower skyline dusk', 'logistics warehouse aerial', 'hotel lobby interior', 'construction site cranes', 'handshake business meeting', 'subway commuters seoul', 'apartment complex night windows'). 콘크리트 외벽 클로즈업·동전·열쇠 같은 흔한 컷은 하루 최대 1장. 사람 얼굴 중심은 피함. 아파트·도시 풍경·주거지 사진은 검색어에 'seoul'이나 'korea'를 넣는다(안 넣으면 유럽 건물 사진이 나옴).
 4. `UNSPLASH_KEY=<키> python3 pipeline/fetch_photos.py workdir` 후 `python3 -I pipeline/render.py workdir` → workdir/reel.mp4 (약 62초, BGM 포함). 영상 중간 프레임 1~2개 `--prev`로 확인(글자 잘림/겹침).
 5. workdir/news.json과 by.json, ids.json도 reels/YYYY-MM-DD/에 함께 복사한다(다음날 중복 회피용). reel.mp4를 reels/YYYY-MM-DD/reel.mp4로 복사 → git commit(-c user.name=boozi -c user.email=gvcaspyun@gmail.com) → push.
 6. raw URL(https://raw.githubusercontent.com/gvcaspyun-cloud/boozi_gang/main/reels/YYYY-MM-DD/reel.mp4)이 200 되면 Windsor instagram `create_video_post`(share_to_feed true, thumb_offset 600) 실행.
