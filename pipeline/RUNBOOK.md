@@ -9,7 +9,7 @@
 3. workdir(/home/claude/work_today)에 news.json 작성:
    {"date":"YYYY-MM-DD","hook":"그날 핵심 숫자 한 줄(약 16자 이내, [[강조]])","intro_q":"...","scenes":[{"src":"언론사 · MM.DD","lines":[4줄],"ctr":{"label":"...","n":숫자,"u":"단위"} 또는 {"label":"...","t":"텍스트"},"q":"사진 영어 검색어","mood":"up|down|deal|neutral"}] x10}
    - lines: 4줄, 줄당 약 16자 이내. 강조는 [[단어]], 카운트업 숫자는 #350#만. 톤은 편한 구어체(~예요/~했어요), 힙한 수사 금지, 숫자는 기사 근거만.
-   - ctr: 큰 숫자 하나(n, dec:true면 소수1자리) 또는 텍스트 t. 기사에 없는 숫자 금지.
+   - ctr: 큰 숫자 하나(n, dec:true면 소수1자리, dec:2면 소수2자리) 또는 텍스트 t. 기사에 없는 숫자 금지.
    - mood: (현재 비활성: render.py MASCOT=False) 갱스터 마스코트(AI로 만든 고정 이미지 pipeline/char/*.png를 움직여 씀. 매일 새로 생성하지 않음. 영상 하단/측면에 자동 배치)의 표정·동작. up=상승·증가·호재(점프), down=하락·감소·악재(풀죽음), deal=딜·매각·인수·수주(deal.png가 없으면 기본 포즈로 대체), neutral=그 외(손 흔들기).
    - intro_q: 매일 다른 주제·구도로 바꾼다(최근 3일 intro_q와 겹치지 않게, 예: 요일·날씨·장소를 바꿔서). 같은 검색어를 반복하면 같은 사진이 나온다.
    - q: 기사 내용과 시각적으로 맞는 사진 검색어. 10개 모두 서로 다른 피사체·구도로(예: 'office tower skyline dusk', 'logistics warehouse aerial', 'hotel lobby interior', 'construction site cranes', 'handshake business meeting', 'subway commuters seoul', 'apartment complex night windows'). 콘크리트 외벽 클로즈업·동전·열쇠 같은 흔한 컷은 하루 최대 1장. 사람 얼굴 중심은 피함. 아파트·도시 풍경·주거지 사진은 검색어에 'seoul'이나 'korea'를 넣는다(안 넣으면 유럽 건물 사진이 나옴).
