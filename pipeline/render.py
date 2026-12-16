@@ -27,7 +27,7 @@ body{height:1920px;background:#000}
 .t .l{font-family:'PT';font-weight:800;font-size:66px;line-height:1.28;letter-spacing:-1.5px;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.75);opacity:0;white-space:nowrap}
 .big .l{font-size:82px}.big .t{top:820px}
 .sc.lay1 .t{top:300px}.sc.lay1.big .t{top:330px}.sc.lay1 .tag{top:225px}
-.sc.lay2 .t{top:880px;align-items:center;text-align:center}.sc.lay2.big .t{top:900px}.sc.lay2 .tag{left:0;right:0;text-align:center;top:480px}
+.sc.lay2 .t{top:880px;align-items:center;text-align:center}.sc.lay2.big .t{top:900px}.sc.lay2 .tag{left:0;right:0;text-align:center;top:430px}
 mark{background:linear-gradient(#FFE500,#FFE500) left bottom/var(--w,0%) 5px no-repeat;color:#FFE500;padding:0 0 3px}
 .pb{position:absolute;left:0;top:0;height:6px;background:#FFE500;z-index:9;width:0}
 </style></head><body><canvas id=cv width=1080 height=1920 style="position:absolute;left:0;top:0"></canvas>@@MC@@<div id=root></div>
