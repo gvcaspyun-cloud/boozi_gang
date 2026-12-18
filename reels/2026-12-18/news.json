@@ -1,0 +1,13 @@
+{"date":"2026-12-18","hook":"월세 [[100만원]] 첫 돌파","intro_q":"friday evening city lights han river bridge seoul",
+"scenes":[
+{"src":"뉴시스 · 12.18","lines":["전국 아파트 월세가","처음으로 [[100만원]]을 넘었어요","서울은 평균 [[170만원]]대","1년 새 8.9% 올랐어요"],"ctr":{"label":"전국 아파트 평균 월세","n":100,"u":"만 원 첫 돌파"},"q":"seoul apartment complex night windows korea","mood":"up"},
+{"src":"뉴시스 · 12.17","lines":["KB 서울 아파트값이","[[96주]] 만에 하락 전환했어요","주간 [[0.02%]] 내렸어요","송파는 낙폭이 두 배로"],"ctr":{"label":"KB 서울 아파트 주간 변동","n":0.02,"dec":2,"u":"% 하락 전환"},"q":"seoul han river apartments autumn aerial korea","mood":"down"},
+{"src":"뉴시스 · 12.18","lines":["방이동 근생 빌딩이","[[179억]]에 손바뀜했어요","2017년엔 128억이었어요","9년 새 [[51억]] 올랐어요"],"ctr":{"label":"송파 방이동 빌딩 매각가","n":179,"u":"억 원"},"q":"commercial building street corner seoul korea","mood":"deal"},
+{"src":"뉴시스 · 12.18","lines":["안산 옛 [[해양과기원]] 부지","시의회가 매각안 통과했어요","13명 찬성, 4명 반대","내년 감정평가 후 공고해요"],"ctr":{"label":"안산 매각 대상 부지","n":10.45,"dec":2,"u":"만㎡"},"q":"coastal research institute campus aerial korea","mood":"deal"},
+{"src":"뉴시스 · 12.18","lines":["서울 집합건물 [[경매]]가","두 달 새 [[57.6%]] 늘었어요","금천·구로·도봉에 몰렸어요","대출 부담이 큰 곳부터예요"],"ctr":{"label":"서울 임의경매 두 달 증가율","n":57.6,"dec":true,"u":"% 급증"},"q":"auction gavel documents desk","mood":"down"},
+{"src":"뉴시스 · 12.17","lines":["광진 [[중곡아파트]]가","LH 공공재건축 첫 인가예요","최고 25층, 5개 동","2028년 착공이 목표예요"],"ctr":{"label":"중곡 공공재건축 총 가구","n":348,"u":"가구"},"q":"old apartment block redevelopment site korea","mood":"deal"},
+{"src":"뉴시스 · 12.18","lines":["부동산서비스업 매출이","1년 새 [[0.6%]] 줄었어요","개발업은 [[8.1%]] 감소했어요","사업체도 7,301곳 줄었어요"],"ctr":{"label":"2025 부동산서비스업 매출","n":211.8,"dec":true,"u":"조 원"},"q":"real estate agency storefront seoul korea","mood":"down"},
+{"src":"뉴시스 · 12.17","lines":["부산 대신동에 [[542가구]]","대신 해모로 클래시움이에요","일반분양은 [[258가구]]","22일 1순위 청약이에요"],"ctr":{"label":"부산 서구 일반분양","n":258,"u":"가구"},"q":"busan hillside neighborhood apartments korea","mood":"neutral"},
+{"src":"뉴시스 · 12.17","lines":["HUG [[전월세 안심신탁]]","첫 계약이 나왔어요","성북구 59㎡ 아파트예요","보증금은 [[3억9500만원]]"],"ctr":{"label":"모집공고 후 첫 계약까지","n":43,"u":"일"},"q":"signing contract pen documents","mood":"neutral"},
+{"src":"뉴시스 · 12.18","lines":["검단 드림로~원당대로가","21일 오전 [[11시]] 열려요","길이 770m, 왕복 4차로","사업비는 [[322억원]]이에요"],"ctr":{"label":"검단 연결도로 길이","n":770,"u":"m 개통"},"q":"new road overpass aerial incheon korea","mood":"neutral"}
+]}

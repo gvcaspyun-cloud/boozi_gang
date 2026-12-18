@@ -18,7 +18,8 @@ for d in recent:  # 사진 id는 지난 전체 기록에서 제외
 used=set();by={};ids={};used_by=set()
 qs=[nj.get("intro_q","korea apartment complex sunrise")]+[s["q"] for s in nj["scenes"]]
 for i,q in enumerate(qs):
-    ok=lambda r:r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
+    bad=lambda r:(not any(k in q for k in("airport","airplane","aircraft")))and any(k in((r.get("alt_description") or "")+" "+(r.get("description") or "")).lower() for k in("airplane","aircraft","airport","jet "))  # 도로 뉴스에 비행기 사진이 섞이는 것 방지
+    ok=lambda r:not bad(r) and r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
     pick=None;w=q.split()
     for qq in [q]+[" ".join(w[:n]) for n in range(len(w)-1,1,-1)]:  # 결과 없으면 단어를 줄여 재시도
         res=get("https://api.unsplash.com/search/photos?"+urllib.parse.urlencode(dict(query=qq,orientation="portrait",content_filter="high",per_page=30)))["results"]
