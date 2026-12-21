@@ -1,0 +1,169 @@
+{
+ "date": "2026-12-21",
+ "hook": "애플 강남 빌딩 [[2550억]]",
+ "intro_q": "monday morning fog skyline seoul korea winter",
+ "scenes": [
+  {
+   "src": "뉴시스 · 12.21",
+   "lines": [
+    "넥슨 창업주 두 딸이",
+    "[[애플 강남]] 빌딩을 사요",
+    "매입가는 [[2,550억]] 원이에요",
+    "전액 현금으로 낸대요"
+   ],
+   "ctr": {
+    "label": "강남 빌딩 매입가",
+    "n": 2550,
+    "u": "억 원"
+   },
+   "q": "gangnam street office buildings dusk seoul korea",
+   "mood": "deal"
+  },
+  {
+   "src": "머니투데이 · 12.17",
+   "lines": [
+    "서울 아파트 전세가",
+    "[[97주]] 연속 올랐어요",
+    "올해 누적 [[9.85%]]예요",
+    "작년의 약 3배예요"
+   ],
+   "ctr": {
+    "label": "서울 아파트 전세 상승",
+    "n": 97,
+    "u": "주 연속"
+   },
+   "q": "apartment windows night lights seoul korea",
+   "mood": "up"
+  },
+  {
+   "src": "머니투데이 · 12.17",
+   "lines": [
+    "서울 아파트값이 주간",
+    "[[0.10%]] 내렸어요",
+    "3년 8개월 만에 최대예요",
+    "송파는 [[0.76%]] 내렸어요"
+   ],
+   "ctr": {
+    "label": "서울 아파트 주간 매매가",
+    "n": 0.1,
+    "dec": 2,
+    "u": "% 하락"
+   },
+   "q": "snow covered apartment buildings seoul korea",
+   "mood": "down"
+  },
+  {
+   "src": "헤럴드경제 · 12.18",
+   "lines": [
+    "서울 전역 [[토허구역]]이",
+    "내년 6월까지 연장돼요",
+    "경기 12곳도 함께예요",
+    "기간은 6월 30일까지예요"
+   ],
+   "ctr": {
+    "label": "토허구역 연장",
+    "n": 6,
+    "u": "개월 연장"
+   },
+   "q": "sejong government complex building korea",
+   "mood": "neutral"
+  },
+  {
+   "src": "파이낸셜뉴스 · 12.20",
+   "lines": [
+    "예보가 [[캄코시티]] 자산을",
+    "14년 만에 팔았어요",
+    "회수금은 약 [[2,132억]] 원",
+    "약 3만 6천 명에게 배당해요"
+   ],
+   "ctr": {
+    "label": "캄코시티 자산 회수금",
+    "n": 2132,
+    "u": "억 원"
+   },
+   "q": "phnom penh cambodia city skyline aerial",
+   "mood": "deal"
+  },
+  {
+   "src": "파이낸셜뉴스 · 12.18",
+   "lines": [
+    "부산 [[센텀 리버루체]]가",
+    "22일 1순위 청약해요",
+    "일반분양은 [[259가구]]예요",
+    "분양가는 5~6억대예요"
+   ],
+   "ctr": {
+    "label": "일반분양 가구 수",
+    "n": 259,
+    "u": "가구"
+   },
+   "q": "busan haeundae cityscape apartments river korea",
+   "mood": "neutral"
+  },
+  {
+   "src": "시사오늘 · 12.21",
+   "lines": [
+    "송파 [[장미1·2·3차]]",
+    "시공사 현장설명회가 열려요",
+    "예정 공사비는 [[3조 원대]]",
+    "5,129가구 규모예요"
+   ],
+   "ctr": {
+    "label": "예정 공사비",
+    "n": 3.45,
+    "dec": 2,
+    "u": "조 원"
+   },
+   "q": "construction site cranes aerial seoul korea",
+   "mood": "deal"
+  },
+  {
+   "src": "뉴스1 · 12.21",
+   "lines": [
+    "삼성물산·현대건설이 맡은",
+    "정비사업 12곳 중",
+    "[[11곳]]이 수의계약이에요",
+    "경쟁 입찰이 줄고 있어요"
+   ],
+   "ctr": {
+    "label": "12곳 중 수의계약",
+    "n": 11,
+    "u": "곳"
+   },
+   "q": "empty meeting room table chairs office window",
+   "mood": "neutral"
+  },
+  {
+   "src": "머니투데이 · 12.17",
+   "lines": [
+    "내년 서울 입주 예정은",
+    "[[2만 2,428가구]]예요",
+    "정비사업 이주는",
+    "[[30개 구역]] 예정이에요"
+   ],
+   "ctr": {
+    "label": "내년 서울 입주 예정",
+    "n": 22428,
+    "u": "가구"
+   },
+   "q": "apartment complex winter afternoon seoul korea",
+   "mood": "neutral"
+  },
+  {
+   "src": "시사오늘 · 12.21",
+   "lines": [
+    "분당 [[샛별마을]] 통합재건축",
+    "23일 현장설명회가 열려요",
+    "[[5,050가구]] 규모예요",
+    "최고 49층으로 추진해요"
+   ],
+   "ctr": {
+    "label": "통합재건축 규모",
+    "n": 5050,
+    "u": "가구"
+   },
+   "q": "suburban apartment towers aerial korea",
+   "mood": "deal"
+  }
+ ]
+}
