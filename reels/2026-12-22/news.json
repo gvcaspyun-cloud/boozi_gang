@@ -1,0 +1,13 @@
+{"date":"2026-12-22","hook":"서울 거래량 [[26.7%]] 급감","intro_q":"winter solstice dawn seoul rooftops korea",
+"scenes":[
+{"src":"파이낸셜뉴스 · 12.22","lines":["11월 서울 아파트 [[거래]]가","매매 [[3,287건]]으로 줄었어요","전월보다 26.7% 감소예요","전세·월세 거래도 줄었어요"],"ctr":{"label":"서울 아파트 매매거래","n":3287,"u":"건"},"q":"empty street apartments seoul korea dusk","mood":"down"},
+{"src":"파이낸스투데이 · 12.18","lines":["웰크론이 이천 물류센터를","[[750억]]에 팔기로 했어요","2024년 693억에 샀던 곳","거래 종결은 23일 예정이에요"],"ctr":{"label":"물류센터 매각가","n":750,"u":"억 원"},"q":"logistics warehouse aerial","mood":"deal"},
+{"src":"딜북뉴스 · 12.21","lines":["영등포 [[이레빌딩]] 매각","젠스타메이트·삼정KPMG가","공동 매각주관을 맡아요","2022년 3075억에 인수했어요"],"ctr":{"label":"2022년 인수가","n":3075,"u":"억 원"},"q":"office tower skyline dusk","mood":"deal"},
+{"src":"딜북뉴스 · 12.17","lines":["물류센터 매각 건이","지난달부터 [[6건]] 집계됐어요","대출 차환 부담이 커져서","내년 매물 더 늘 전망이에요"],"ctr":{"label":"물류센터 매각 건수","n":6,"u":"건"},"q":"container port cranes aerial","mood":"deal"},
+{"src":"딜사이트 · 12.21","lines":["이마트가 23일","신세계프라퍼티로부터","자산을 인수할 예정이에요","규모는 약 [[1조572억 원]]"],"ctr":{"label":"인수 규모","t":"1조 572억"},"q":"shopping mall exterior seoul korea","mood":"deal"},
+{"src":"브릿지경제 · 12.18","lines":["11월 경기 청약 경쟁률","[[1.65대 1]]로 첫 2대 1 아래","서울은 69.02대 1로","31개월 만에 가장 낮아요"],"ctr":{"label":"경기 1순위 경쟁률","n":1.65,"dec":2,"u":"대 1"},"q":"apartment sales gallery model miniature building","mood":"down"},
+{"src":"뉴시스 · 12.14","lines":["서울 아파트 거래 4건 중","1건이 [[6~9억]] 중저가예요","20억 이상 거래 비중은","16.6%→10.6%로 줄었어요"],"ctr":{"label":"6~9억 거래 비중","n":25.7,"dec":true,"u":"%"},"q":"nowon seoul apartment complex trees korea","mood":"neutral"},
+{"src":"비즈한국 · 12.21","lines":["압구정 [[한양4차]]가","주간 최고가로 거래됐어요","전용 208.65㎡ [[84억 원]]","2위는 미성2차 47.5억 원"],"ctr":{"label":"주간 최고 거래가","n":84,"u":"억 원"},"q":"luxury high-rise residential seoul night korea","mood":"up"},
+{"src":"브릿지경제 · 12.14","lines":["10월 신규 주담대 금리","연 [[4.98%]]까지 올랐어요","지난해 12월은 4.23%","기준금리도 3.25%예요"],"ctr":{"label":"신규 주담대 금리","n":4.98,"dec":2,"u":"%"},"q":"bank building facade korea","mood":"down"},
+{"src":"아시아경제 · 12.15","lines":["노원 상계주공6단지 58㎡","이달 [[8억3500만원]] 거래","지금 호가는 7억대 후반","금리 부담에 매수세 약해요"],"ctr":{"label":"상계주공6단지 거래가","n":8.35,"dec":2,"u":"억 원"},"q":"residential complex hillside seoul korea winter","mood":"down"}
+]}
