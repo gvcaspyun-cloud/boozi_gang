@@ -1,0 +1,13 @@
+{"date":"2026-12-23","hook":"서울 매물 [[8만6천건]] 돌파","intro_q":"wednesday morning cloudy han river bridges seoul korea",
+"scenes":[
+{"src":"국민일보 · 12.23","lines":["서울 아파트 매매 매물이","[[8만 6천 건]]을 넘었어요","올해 들어 가장 많아요","전세 매물은 2만 2천 건대"],"ctr":{"label":"서울 아파트 매매 매물","n":86170,"u":"건"},"q":"apartment rooftops crowded seoul korea","mood":"up"},
+{"src":"세계일보 · 12.22","lines":["정부가 [[공적주택]]을","2030년까지 [[119만 가구]]","청년 전월세 대출은","만 [[39세]]까지 넓혀요"],"ctr":{"label":"공적주택 공급 목표","n":119,"u":"만 가구"},"q":"public housing apartment blocks korea aerial","mood":"up"},
+{"src":"딜사이트 · 12.22","lines":["기술보증기금이","여의도 빌딩을 [[480억]]에","매입하는 계약을 맺었어요","연면적은 [[7,124㎡]]예요"],"ctr":{"label":"여의도 빌딩 매입가","n":480,"u":"억 원"},"q":"yeouido office building river dusk seoul korea","mood":"deal"},
+{"src":"뉴스웨이 · 12.22","lines":["1기 신도시 재건축","내년 지정 가능 [[9.9만 가구]]","기본계획 물량의 [[4.4배]]","일산이 3.1만 가구로 최대"],"ctr":{"label":"특별정비구역 지정 가능","n":99017,"u":"가구"},"q":"ilsan lake park apartments korea","mood":"up"},
+{"src":"머니투데이 · 12.16","lines":["DL그룹이 호텔 3곳","일괄 매각을 접었어요","메종글래드 제주는","[[2,200억]]에 매각 공시"],"ctr":{"label":"메종글래드 제주 매각가","n":2200,"u":"억 원"},"q":"jeju island hotel coast korea","mood":"deal"},
+{"src":"이투데이 · 12.19","lines":["오늘 평택 고덕에서","[[힐스테이트 고덕엘리스트]]","1순위 청약을 받아요","이번 주 전국 [[3,929가구]]"],"ctr":{"label":"12월 4주 분양 물량","n":3929,"u":"가구"},"q":"apartment complex autumn korea","mood":"neutral"},
+{"src":"딜북뉴스 · 12.17","lines":["물류센터 매물이","쏟아지고 있어요","11월부터 매각 추진 [[6건]]","내년엔 더 늘 전망이에요"],"ctr":{"label":"11월 이후 매각 추진","n":6,"u":"건"},"q":"freight trucks highway dusk korea","mood":"deal"},
+{"src":"SBS Biz · 12.16","lines":["공공기관 2차 지방이전","오늘 오전 10시 발표해요","검토 대상은 [[350여 곳]]","한국은행 본점도 거론돼요"],"ctr":{"label":"이전 검토 공공기관","n":350,"u":"여 곳"},"q":"provincial city skyline korea dawn","mood":"neutral"},
+{"src":"딜북뉴스 · 12.22","lines":["부국증권이 투자한","고양 삼송 물류센터","평가액이 [[275억]]으로","원금의 [[65%]]를 손실 반영"],"ctr":{"label":"펀드 투자 평가손실","n":65,"u":"%"},"q":"empty warehouse interior shelves","mood":"down"},
+{"src":"인베스트조선 · 12.23","lines":["해외 자산 리츠 5곳","주가가 공모가보다","[[75~89%]] 낮아졌어요","내년 대출 만기도 부담이에요"],"ctr":{"label":"공모가 대비 주가","t":"-75~89%"},"q":"stock chart screen decline","mood":"down"}
+]}
