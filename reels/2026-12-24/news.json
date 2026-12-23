@@ -1,0 +1,13 @@
+{"date":"2026-12-24","hook":"전셋값 올해 [[9.85%]] 급등","intro_q":"christmas eve dusk seoul apartments lights korea",
+"scenes":[
+{"src":"MTN · 12.24","lines":["서울 전세 재계약 [[8.0%]]가","월세로 바뀌었어요","그중 68%는 보증금 그대로","월세만 더 얹었어요"],"ctr":{"label":"전세 재계약 중 월세 전환","n":8.0,"dec":true,"u":"%"},"q":"family moving boxes apartment interior","mood":"up"},
+{"src":"MTN · 12.23","lines":["삼성물산이 송파 [[오금현대]]에","입찰제안서를 냈어요","공사비 추산 [[1.66조]] 원","시공사 총회는 1월 30일"],"ctr":{"label":"오금현대 공사비","n":1.66,"dec":2,"u":"조 원"},"q":"construction crane high-rise seoul korea twilight","mood":"deal"},
+{"src":"MTN · 12.23","lines":["분당 [[샛별마을]] 재건축 현설","6개 건설사가 참석했어요","공사비 [[3.1조]] 원, 5050가구","입찰 마감은 2월 11일"],"ctr":{"label":"샛별마을 공사비","n":3.1,"dec":true,"u":"조 원"},"q":"seoul apartment towers aerial korea dusk","mood":"deal"},
+{"src":"MTN · 12.22","lines":["영동선 서창~안산 확장 1공구","[[호반산업]]이 1순위예요","투찰가 [[2276억]] 원","22개사가 입찰했어요"],"ctr":{"label":"호반산업 투찰가","n":2276,"u":"억 원"},"q":"highway expressway lanes aerial korea","mood":"deal"},
+{"src":"MTN · 12.23","lines":["세종 [[크린넷]] 5-2차 공사","브니엘네이처가 앞서갔어요","설계 [[90.8점]] 대 85.8점","가격 평가는 남아 있어요"],"ctr":{"label":"LH 사업비","n":661,"u":"억 원"},"q":"recycling plant pipes industrial facility","mood":"deal"},
+{"src":"MTN · 12.22","lines":["마포 [[염리4구역]] 입찰 앞두고","현대건설이 조건 수정 요청","평당 공사비 930→[[980만]]","책임준공 조항도 빼달래요"],"ctr":{"label":"요청한 평당 공사비","n":980,"u":"만 원"},"q":"architect blueprint meeting table","mood":"deal"},
+{"src":"MTN · 12.22","lines":["내년 [[보편형 임대]] 도입돼요","소득 기준 중위 200% 이하","임대료는 시세의 85% 수준","내년 3만 가구 공급해요"],"ctr":{"label":"내년 보편형 임대 공급","n":3,"u":"만 가구"},"q":"apartment complex playground seoul korea","mood":"up"},
+{"src":"MTN · 12.22","lines":["서울 [[청년안심주택]] 2년 만에","건대입구 인근 151가구예요","지난해 신규 인허가는 [[0건]]","이자 지원율도 2→4%로"],"ctr":{"label":"건대입구 청년안심주택","n":151,"u":"가구"},"q":"university district street seoul korea evening","mood":"up"},
+{"src":"MTN · 12.22","lines":["미리내집 823가구 모집해요","역대 최대 규모예요","그런데 [[93.4%]]가","대출 기준 4억을 넘어요"],"ctr":{"label":"대출 기준 넘은 물량","n":93.4,"dec":true,"u":"%"},"q":"paperwork application desk pen","mood":"down"},
+{"src":"MTN · 12.24","lines":["운영형 [[민자사업]] 도입 추진","2035년까지 끝나는 사업 [[489개]]","1호는 평택~시흥 확장","건설사 유인책이 과제예요"],"ctr":{"label":"운영기간 종료 민자사업","n":489,"u":"개"},"q":"bridge over river aerial korea","mood":"neutral"}
+]}
