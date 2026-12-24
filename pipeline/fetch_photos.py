@@ -16,8 +16,15 @@ for d in recent[-7:]:
 for d in recent:  # 사진 id는 지난 전체 기록에서 제외
     if os.path.exists(d+"ids.json"):avoid_id|=set(json.load(open(d+"ids.json")).values())
 used=set();by={};ids={};used_by=set()
+# ONLY="3,8" 처럼 번호(0=인트로)를 주면 그 장면 사진만 다시 받는다(나머지는 기존 bgN.jpg·by.json·ids.json 유지). Unsplash 요청 한도 절약용
+ONLY=set(int(x) for x in os.environ["ONLY"].split(",")) if os.environ.get("ONLY") else None
+if ONLY:
+    _b=json.load(open(f"{W}/by.json"));_i=json.load(open(f"{W}/ids.json"))
+    for k in _b:
+        if int(k) not in ONLY:by[int(k)]=_b[k];ids[int(k)]=_i[k];used.add(_i[k]);used_by.add(_b[k])
 qs=[nj.get("intro_q","korea apartment complex sunrise")]+[s["q"] for s in nj["scenes"]]
 for i,q in enumerate(qs):
+    if ONLY and i not in ONLY:continue
     _t=lambda r:((r.get("alt_description") or "")+" "+(r.get("description") or "")).lower()
     bad=lambda r:((not any(k in q for k in("airport","airplane","aircraft")))and any(k in _t(r) for k in("airplane","aircraft","airport","jet ")))or((not any(k in q for k in("crypto","bitcoin","coin")))and any(k in _t(r) for k in("crypto","bitcoin","binance","ethereum","trading app")))or(("apartment" in q and not any(k in q for k in("village","rural","farm","mountain","countryside")))and any(k in _t(r) for k in("small town","village","farm","countryside","rural")))  # 비행기·암호화폐 화면·시골 마을 사진 제외  # 도로 뉴스에 비행기 사진이 섞이는 것 방지
     ok=lambda r:not bad(r) and r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
@@ -36,4 +43,5 @@ for i,q in enumerate(qs):
     open(f"{W}/bg{i}.jpg","wb").write(get(pick["urls"]["raw"]+"&w=1400&h=2000&fit=crop&q=85&fm=jpg",True))
     try:get(pick["links"]["download_location"])
     except Exception:pass
+by=dict(sorted(by.items()));ids=dict(sorted(ids.items()))
 json.dump(by,open(f"{W}/by.json","w"),ensure_ascii=False);json.dump(ids,open(f"{W}/ids.json","w"));print(by)
