@@ -26,7 +26,7 @@ qs=[nj.get("intro_q","korea apartment complex sunrise")]+[s["q"] for s in nj["sc
 for i,q in enumerate(qs):
     if ONLY and i not in ONLY:continue
     _t=lambda r:((r.get("alt_description") or "")+" "+(r.get("description") or "")).lower()
-    bad=lambda r:((not any(k in q for k in("airport","airplane","aircraft")))and any(k in _t(r) for k in("airplane","aircraft","airport","jet ")))or((not any(k in q for k in("crypto","bitcoin","coin")))and any(k in _t(r) for k in("crypto","bitcoin","binance","ethereum","trading app")))or(("apartment" in q and not any(k in q for k in("village","rural","farm","mountain","countryside")))and any(k in _t(r) for k in("small town","village","farm","countryside","rural")))  # 비행기·암호화폐 화면·시골 마을 사진 제외  # 도로 뉴스에 비행기 사진이 섞이는 것 방지
+    bad=lambda r:((not any(k in q for k in("airport","airplane","aircraft")))and any(k in _t(r) for k in("airplane","aircraft","airport","jet ")))or((not any(k in q for k in("crypto","bitcoin","coin")))and any(k in _t(r) for k in("crypto","bitcoin","binance","ethereum","trading app")))or((not any(k in q for k in("road","traffic","highway","street","expressway","commuter","subway","car")))and any(k in _t(r) for k in("traffic","taxi","cars","car park")))or(("apartment" in q and not any(k in q for k in("village","rural","farm","mountain","countryside")))and any(k in _t(r) for k in("small town","village","farm","countryside","rural")))  # 비행기·암호화폐 화면·시골 마을 사진 제외  # 도로 뉴스에 비행기 사진이 섞이는 것 방지
     ok=lambda r:not bad(r) and r["id"] not in used and r["id"] not in avoid_id and r["user"]["name"] not in avoid_by and r["user"]["name"] not in used_by
     pick=None;w=q.split()
     for qq in [q]+[" ".join(w[:n]) for n in range(len(w)-1,1,-1)]:  # 결과 없으면 단어를 줄여 재시도

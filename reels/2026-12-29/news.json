@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-29",
+ "hook": "정비 수주 [[69조]] 역대 최대",
+ "intro_q": "year-end foggy morning han river bridge seoul korea",
+ "scenes": [
+  {"src":"쿠키뉴스 · 12.29","lines":["10대 건설사 정비사업 수주","올해 [[69조 2,736억]]으로 역대 최대","작년 연간보다 42% 많아요","연말 총회까지 [[71조]] 전망"],"ctr":{"label":"10대 건설사 정비 수주","n":69.27,"dec":2,"u":"조 원"},"q":"stacked blueprints rolled architecture desk","mood":"deal"},
+  {"src":"뉴데일리 · 12.28","lines":["HDC현산이 용산 [[강변강서]]","재건축 시공사로 뽑혔어요","211가구, 최고 39층 규모","공사비는 약 [[1,008억]]이에요"],"ctr":{"label":"강변강서 공사비","n":1008,"u":"억 원"},"q":"yongsan han river apartments seoul korea aerial","mood":"deal"},
+  {"src":"이투데이 · 12.24","lines":["서울 [[우리금융디지털타워]]","매각이 5개월째 지연 중이에요","우협이 계약금 전환 기한을","12월에만 두 번 미뤘어요"],"ctr":{"label":"매각 희망가","n":3100,"u":"억 원 안팎"},"q":"downtown seoul skyscrapers night city lights korea","mood":"deal"},
+  {"src":"더파워 · 12.26","lines":["한은이 PF 위험을 경고했어요","금융권 PF 위험노출액은","최고점보다 [[62조]] 줄었지만","증권사 연체율은 [[29.7%]]예요"],"ctr":{"label":"금융권 PF 위험노출","n":168.8,"dec":true,"u":"조 원"},"q":"financial district seoul yeouido skyline korea","mood":"down"},
+  {"src":"폴리뉴스 · 12.28","lines":["PF [[리파이낸싱 1호]]가 나왔어요","마포 아현 재개발 사업장에","주택금융공사 보증이 붙었어요","높은 이자를 낮은 이자로 갈아타요"],"ctr":{"label":"분양 완료 세대·실","n":407,"u":"세대·실"},"q":"handshake business meeting","mood":"deal"},
+  {"src":"한국경제 · 12.27","lines":["내년 민간 아파트 공급 계획","[[27만 4,888가구]]예요","올해 계획보다 많아요","다만 분양 시기 미정이 [[28%]]"],"ctr":{"label":"2027 민간 아파트 공급","n":27.49,"dec":2,"u":"만 가구"},"q":"apartment complex aerial seoul korea daytime","mood":"up"},
+  {"src":"한국금융신문 · 12.28","lines":["부산 [[괴정역 푸르지오]] 분양","총 757가구 중 일반분양 228가구","유주택자도 청약할 수 있어요","1순위 접수는 [[12월 29일]]"],"ctr":{"label":"일반분양","n":228,"u":"가구"},"q":"busan harbor bridge cityscape korea","mood":"neutral"},
+  {"src":"비즈니스워치 · 12.27","lines":["내년 1월 서울 입주는","딱 [[465가구]]뿐이에요","전국도 1만 426가구로","올해 1월보다 [[58.5%]] 줄어요"],"ctr":{"label":"내년 1월 서울 입주","n":465,"u":"가구"},"q":"empty living room sunlight modern apartment interior","mood":"down"},
+  {"src":"한국경제 · 12.27","lines":["건설공사비지수는 [[139.16]]","10월 기준이에요","1년 전보다 [[5.45%]] 올랐어요","건설 비용이 계속 오르고 있어요"],"ctr":{"label":"건설공사비지수","n":139.16,"dec":2,"u":"▲ 5.45%"},"q":"steel beams construction site","mood":"up"},
+  {"src":"비즈니스워치 · 12.27","lines":["KB 서울 매수우위지수","[[40.2]]로 5주 연속 하락했어요","11월 셋째 주엔 55.1이었어요","강남 11개구는 [[36.1]]이에요"],"ctr":{"label":"KB 서울 매수우위지수","n":40.2,"dec":true,"u":"5주 연속 하락"},"q":"line chart declining screen finance dashboard","mood":"down"}
+ ]
+}
