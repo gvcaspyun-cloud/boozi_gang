@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-30",
+ "hook": "주담대 [[7개월]] 만에 하락",
+ "intro_q": "new year eve week winter evening seoul apartment lights korea",
+ "scenes": [
+  {
+   "src": "아시아경제 · 12.29",
+   "lines": [
+    "주담대 금리가 [[7개월]] 만에",
+    "전월보다 0.02%p 내렸어요",
+    "고정형은 5.01%로",
+    "0.12%p 내렸어요"
+   ],
+   "ctr": {
+    "label": "은행 주담대 금리",
+    "n": 4.96,
+    "dec": 2,
+    "u": "%"
+   },
+   "q": "bank counter documents pen korea",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.28",
+   "lines": [
+    "내년 1월 전국 분양은",
+    "[[15,878가구]]예요",
+    "작년 1월보다 73% 많고",
+    "과천에서만 4,071가구"
+   ],
+   "ctr": {
+    "label": "1월 전국 분양 예정",
+    "n": 15878,
+    "u": "가구"
+   },
+   "q": "gwacheon apartment complex aerial korea",
+   "mood": "up"
+  },
+  {
+   "src": "아시아경제 · 12.29",
+   "lines": [
+    "제놀루션이 마곡 사옥을",
+    "[[237억 5천만 원]]에 팔아요",
+    "차입금 갚고 송도로",
+    "통합할 계획이래요"
+   ],
+   "ctr": {
+    "label": "마곡 사옥 매각가",
+    "n": 237.5,
+    "dec": true,
+    "u": "억 원"
+   },
+   "q": "biotech laboratory glass building exterior",
+   "mood": "deal"
+  },
+  {
+   "src": "서울신문 · 12.29",
+   "lines": [
+    "서울 원룸 전세·월세가",
+    "[[6개월 만]]에 같이 올랐어요",
+    "평균 전세 2억 1,665만",
+    "월세는 71만 원이에요"
+   ],
+   "ctr": {
+    "label": "서울 원룸 평균 월세",
+    "n": 71,
+    "u": "만 원"
+   },
+   "q": "small studio apartment room interior window",
+   "mood": "up"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "신한은행이 퍼시픽타워를",
+    "[[6,975억 원]]에 샀어요",
+    "페블스톤 펀드가 판 건물",
+    "차입 없이 자기 돈으로"
+   ],
+   "ctr": {
+    "label": "퍼시픽타워 매입가",
+    "n": 6975,
+    "u": "억 원"
+   },
+   "q": "seoul city hall plaza office towers daytime korea",
+   "mood": "deal"
+  },
+  {
+   "src": "파이낸셜뉴스 · 12.29",
+   "lines": [
+    "국토부 정비조합 점검에서",
+    "위반이 [[244건]] 나왔어요",
+    "수사 의뢰만 38건이고",
+    "공사비 검증 안 한 곳 11곳"
+   ],
+   "ctr": {
+    "label": "정비조합 위반 적발",
+    "n": 244,
+    "u": "건"
+   },
+   "q": "construction site scaffolding apartment seoul korea",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "삼성동 남경센터 인수가",
+    "끝내 무산됐어요",
+    "이화운용은 보증금 [[6억]]을",
+    "돌려받지 못했어요"
+   ],
+   "ctr": {
+    "label": "몰취된 보증금",
+    "n": 6,
+    "u": "억 원"
+   },
+   "q": "empty office floor desks window city view",
+   "mood": "deal"
+  },
+  {
+   "src": "뉴스핌 · 12.30",
+   "lines": [
+    "내년 집값 전망 설문에서",
+    "전문가 29명 중 [[10명]]이",
+    "5% 상승을 꼽았어요",
+    "하락 예상은 6명이에요"
+   ],
+   "ctr": {
+    "label": "5% 상승 전망 비율",
+    "n": 34.5,
+    "dec": true,
+    "u": "%"
+   },
+   "q": "new year desk notebook pen minimal morning",
+   "mood": "neutral"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "중구 [[남산 소월타워]]는",
+    "6,300억 원 매각 MOU가",
+    "중단됐어요",
+    "10월부터 재매각 중이에요"
+   ],
+   "ctr": {
+    "label": "중단된 매각 협의",
+    "n": 6300,
+    "u": "억 원"
+   },
+   "q": "namsan tower seoul winter korea",
+   "mood": "deal"
+  },
+  {
+   "src": "헤럴드경제 · 12.24",
+   "lines": [
+    "전국 182개 시군구 중",
+    "집값 내린 곳이 [[95곳]]이에요",
+    "한 주 전엔 92곳이었고",
+    "전국 평균은 0.00%예요"
+   ],
+   "ctr": {
+    "label": "집값 하락 지역",
+    "n": 95,
+    "u": "곳"
+   },
+   "q": "seoul residential neighborhood rooftops korea aerial snow",
+   "mood": "neutral"
+  }
+ ]
+}
