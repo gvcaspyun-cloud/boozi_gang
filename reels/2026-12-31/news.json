@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-31",
+ "hook": "광화문 [[7,700억]] 딜",
+ "intro_q": "last sunrise of the year seoul skyline winter korea",
+ "scenes": [
+  {
+   "src": "MTN · 12.26",
+   "lines": [
+    "광화문 [[콘코디언빌딩]]을",
+    "현대해상 컨소가 품어요",
+    "3.3㎡당 약 4,200만 원",
+    "총 [[7,700억]] 이상 예상이에요"
+   ],
+   "ctr": {
+    "label": "예상 거래가",
+    "n": 7700,
+    "u": "억 원 이상"
+   },
+   "q": "gwanghwamun seoul skyscrapers dusk korea",
+   "mood": "deal"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "서울 아파트값이 4주째",
+    "[[0.11%]] 떨어졌어요",
+    "하락한 자치구는",
+    "10곳에서 [[12곳]]으로 늘었어요"
+   ],
+   "ctr": {
+    "label": "서울 주간 아파트값",
+    "n": 0.11,
+    "dec": 2,
+    "u": "% 하락"
+   },
+   "q": "seoul apartment towers aerial korea dusk",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "강남·서초·송파·강동",
+    "올해 누적이 [[-0.43%]]예요",
+    "작년 같은 기간엔",
+    "[[15.37%]] 올랐어요"
+   ],
+   "ctr": {
+    "label": "동남권 올해 누적",
+    "t": "-0.43%"
+   },
+   "q": "gangnam seoul skyline han river korea evening",
+   "mood": "down"
+  },
+  {
+   "src": "MTN · 12.16",
+   "lines": [
+    "대치동 은마 전용 76㎡가",
+    "최저가 [[31억 2,150만]]에",
+    "경매에서 유찰됐어요",
+    "1월 19일 다시 경매해요"
+   ],
+   "ctr": {
+    "label": "은마 최저입찰가",
+    "n": 31.2,
+    "dec": true,
+    "u": "억 원"
+   },
+   "q": "auction gavel wooden desk courtroom",
+   "mood": "deal"
+  },
+  {
+   "src": "이투데이 · 12.26",
+   "lines": [
+    "새해부터 비거주 1주택자는",
+    "전세대출 받기 어려워요",
+    "영향 대상은 약 [[6만 건]]",
+    "금액은 [[9조 3천억 원]]이에요"
+   ],
+   "ctr": {
+    "label": "전세대출 영향 규모",
+    "n": 9.3,
+    "dec": true,
+    "u": "조 원"
+   },
+   "q": "apartment building facade windows seoul korea",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "3분기 서울 오피스 최대",
+    "거래는 종로 [[G1 서울]]",
+    "미래에셋이 블라인드펀드로",
+    "[[1조 5,230억]]에 샀어요"
+   ],
+   "ctr": {
+    "label": "G1 서울 매입가",
+    "n": 15230,
+    "u": "억 원"
+   },
+   "q": "office tower facade daytime seoul korea",
+   "mood": "deal"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "비즈코가 삼성동",
+    "[[브이플렉스]]를 샀어요",
+    "코람코 등과 경쟁 끝에",
+    "[[4,230억 원]]에 인수했어요"
+   ],
+   "ctr": {
+    "label": "브이플렉스 인수가",
+    "n": 4230,
+    "u": "억 원"
+   },
+   "q": "modern glass building facade blue sky",
+   "mood": "deal"
+  },
+  {
+   "src": "더팩트 · 12.29",
+   "lines": [
+    "서울 민간아파트 분양가가",
+    "3.3㎡당 [[6,355만 원]]이에요",
+    "5월 말 처음으로",
+    "6천만 원을 넘었어요"
+   ],
+   "ctr": {
+    "label": "서울 분양가(3.3㎡당)",
+    "n": 6355,
+    "u": "만 원"
+   },
+   "q": "tower cranes apartment construction seoul korea",
+   "mood": "up"
+  },
+  {
+   "src": "더팩트 · 12.29",
+   "lines": [
+    "10월 말 준공 후 미분양",
+    "[[2만 7,545가구]]예요",
+    "그중 [[83%]]가 지방이에요",
+    "지방에만 2만 2,868가구"
+   ],
+   "ctr": {
+    "label": "준공 후 미분양",
+    "n": 27545,
+    "u": "가구"
+   },
+   "q": "high-rise apartment blocks dusk skyline seoul korea",
+   "mood": "down"
+  },
+  {
+   "src": "이투데이 · 12.24",
+   "lines": [
+    "서울 아파트 올해 누적",
+    "전세가 [[9.88%]] 올랐어요",
+    "매매는 8.64%예요",
+    "전세가 더 많이 올랐어요"
+   ],
+   "ctr": {
+    "label": "서울 전세 올해 누적",
+    "n": 9.88,
+    "dec": 2,
+    "u": "% 상승"
+   },
+   "q": "moving boxes new home living room",
+   "mood": "up"
+  }
+ ]
+}
